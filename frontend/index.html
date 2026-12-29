@@ -2,28 +2,12 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CrossSignal AI · Cross-Channel Scam Intelligence</title>
-    <script>
-      (function () {
-        try {
-          var saved = localStorage.getItem("crosssignal_theme");
-          var theme =
-            saved === "dark" || saved === "light"
-              ? saved
-              : window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches
-                ? "light"
-                : "dark";
-          document.documentElement.setAttribute("data-theme", theme);
-          var density = localStorage.getItem("crosssignal_density") || "comfortable";
-          document.documentElement.setAttribute("data-density", density);
-        } catch (e) {
-          document.documentElement.setAttribute("data-theme", "dark");
-        }
-      })();
-    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#08090b" />
+    <title>CrossSignal AI · Investigator</title>
+    <link rel="icon" href="/mark.svg" />
   </head>
-  <body>
+  <body style="margin: 0; background: #08090b">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
